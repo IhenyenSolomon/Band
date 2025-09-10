@@ -1,0 +1,436 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Lato", sans-serif;
+}
+
+
+.mob{
+  display: none;
+  background-color: black;
+  padding: 13px 0 0;
+  box-shadow: 0 0 4.8px;
+  position: fixed;
+  z-index: 99;
+  width: 100%;
+}
+
+.mob p a {
+  text-decoration: none;
+  color: white;
+  padding: 16px 20px;
+}
+
+.mob p a:hover {
+  background-color: gainsboro;
+  color: black;
+}
+
+.mob .dropdown {
+  position: relative;
+}
+
+.mob .dropdown .dropbtn {
+  color: white;
+  padding: 15px 20px;
+   float: right;
+   margin: -35px 39px 0 0;
+}
+
+.mob .dropdown .dropbtn:hover{
+  background-color: gainsboro;
+  color: black;
+}
+
+.mob .dropdown .dropdown-menu {
+  position: absolute;
+  display: none;
+  top: 14px;
+  width: 100vw;
+}
+
+.mob .dropdown:hover .dropdown-menu{
+    display: block;
+    background-color: rgb(255, 255, 255);
+}
+
+.mob .dropdown .dropdown-menu a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    background-color: black;
+    padding: 15px 18px;
+}
+
+.mob .dropdown .dropdown-menu a:hover{
+   background-color: gainsboro;
+   color: black;
+}
+
+nav{
+  background-color: black;
+  padding: 15px 0;
+  box-shadow: 0 0 4.8px;
+  position: fixed;
+  z-index: 99;
+  width: 100%;
+}
+
+ul li {
+  display: inline-block;
+}
+
+ul li a {
+  padding: 16px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+nav p {
+  float: right;
+  color: white;
+  margin-top: -34px;
+  padding: 15px 15px 15px 15px;
+}
+
+nav p:hover {
+  background-color: rgba(238, 36, 36, 0.808);
+}
+
+ul li a:hover {
+  color: black;
+  background-color: gainsboro;
+  padding-bottom: 12.5px;
+}
+
+nav ul .dropdown {
+  position: relative;
+}
+
+nav ul .dropdown .dropdown-menu {
+  position: absolute;
+  display: none;
+  top: 34px;
+}
+
+nav .dropdown:hover .dropdown-menu{
+    display: block;
+    background-color: rgb(255, 255, 255);
+}
+
+nav ul .dropdown:hover .dropbtn{
+ background-color: gainsboro;   
+color:black
+}
+
+nav ul .dropdown .dropdown-menu a{
+    display: block;
+    color: black;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  margin-top: 45px;
+}
+
+.banner .text {
+  position: absolute;
+  bottom: 40px;
+  left: 38%;
+  color: white;
+  text-align: center;
+}
+
+.banner .text h3 {
+  font-weight: 400;
+  padding: 15px;
+}
+
+.banner .text p {
+  font-weight: 600;
+
+}
+
+.band {
+  padding: 80px 21%;
+}
+
+.band h2 {
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 30px;
+}
+
+.band .mid {
+  padding: 20px 0;
+  color: rgba(0, 0, 0, 0.651);
+  text-align: center;
+}
+
+.band .txt {
+  text-align: justify;
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+.band .names {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px 2%;
+  padding-top: 50px;
+}
+
+.band .names .name p {
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.band .names .name img {
+  width: 170px;
+  border-radius: 5px;
+}
+
+.tour {
+  padding: 80px 21%;
+  background-color: black;
+}
+
+.tour h2 {
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 30px;
+  color: white;
+}
+
+.tour .mid {
+  padding: 20px 0;
+  color: rgba(0, 0, 0, 0.651);
+  text-align: center;
+  color: rgba(255, 255, 255, 0.514);
+}
+
+.tour .dates {
+  background-color: white;
+  margin-top: 20px;
+}
+
+.tour .dates p {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.192);
+  padding: 15px;
+}
+
+.tour .dates p span {
+  background-color: red;
+  color: white;
+  padding: 5px;
+  margin-left: 30px;
+}
+
+.tour .dates p .num {
+  float: right;
+  margin-right: 20px;
+  border-radius: 50%;
+  background-color: black;
+  padding: 3px 7px 5px;
+}
+
+.tour .cities {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px 2%;
+}
+
+.tour .cities .city {
+  width: 250px;
+}
+
+.tour .cities .city img {
+  width: 100%;
+}
+
+.tour .cities .city img:hover {
+  opacity: .8;
+}
+
+.tour .cities .city .text {
+  background-color: white;
+  padding: 15px;
+  margin-top: -3px;
+}
+
+
+.tour .cities .city .text  .day{
+  
+  padding: 15px 0;
+  color: rgba(0, 0, 0, 0.493);
+}
+
+.tour .cities .city button {
+  padding: 10px 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  margin-top: 20px;
+}
+
+
+.contact {
+  padding: 80px 21%;
+}
+
+.contact h2 {
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 3px;
+  font-size: 30px;
+}
+
+.contact .mid {
+  padding: 20px 0;
+  color: rgba(0, 0, 0, 0.651);
+  text-align: center;
+}
+
+.contact .content {
+  padding-top: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 30px 3%;
+}
+
+.contact .content .left {
+  width: 500px;
+}
+
+.contact .content .left p {
+  padding: 5px 0;
+  font-size: 17px;
+}
+
+.contact .content .left p span {
+  margin-left: 15px;
+}
+
+.contact .content .right form input{
+  width: 35%;
+  height: 40px;
+  text-indent: 5px;
+  border-color: rgba(0, 0, 0, 0.205);
+}
+
+.contact .content .right form .msg{
+  width: 71.5%;
+  margin-top: 15px;
+}
+
+.contact .content .right form button{
+  margin-left: 55%;
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: black;
+  color: white;
+  border: none;
+}
+
+footer {
+  padding: 70px 0;
+  background-color: rgba(243, 238, 238, 0.589);
+  text-align: center;
+}
+
+footer .icons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0 10px;
+  font-size: 20px;
+  color: rgba(0, 0, 0, 0.671);
+  padding-bottom: 20px;
+}
+
+footer .icons p:hover {
+  opacity: .7;
+}
+
+footer p a {
+  color: black;
+}
+
+footer p a:hover {
+  color: green;
+}
+
+@media screen and (max-width:768px) {
+  .banner .text {
+  left: 28%;
+}
+
+.band, .tour , .contact {
+  padding: 80px 1%;
+}
+}
+
+@media screen and (max-width:425px) {
+  .mob {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+
+  .banner .text {
+    display: none;
+  }
+  .band .names {
+    flex-direction: column;
+  }
+
+  .band .names .name img {
+    width: 300px;
+    border-radius: 5px;
+  }
+
+  .tour .cities {
+    flex-direction: column;
+  }
+
+  .tour .cities .city {
+    width: 400px;
+}
+
+  .contact .content {
+    flex-direction: column;
+  }
+
+  .contact .content .right form input{
+  width: 99%;
+  margin-bottom: 10px;
+}
+
+.contact .content .right form .msg{
+  width: 99%;
+  margin-top: 0;
+}
+
+.contact .content .right form button{
+  float: right;
+  margin-left:0;
+  margin-top: 0;
+}
+
+}
